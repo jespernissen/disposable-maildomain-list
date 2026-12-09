@@ -712,7 +712,6 @@ podam.pl
 reftoken.net
 rxtx.us
 ryanb.com
-szucsati.net
 tinoza.org
 tracciabi.li
 tweakly.net
