@@ -75,7 +75,6 @@ spamex.com
 spamgourmet.com
 spamgourmet.net
 spamgourmet.org
-spammotel.com
 spamthis.co.uk
 tempe-mail.com
 TempEMail.net
@@ -123,7 +122,6 @@ discard.email
 domozmail.com
 dropmail.me
 e-mail.com
-easytrashmail.com
 einrot.com
 emil.com
 eyepaste.com
