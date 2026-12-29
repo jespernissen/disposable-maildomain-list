@@ -221,7 +221,6 @@ clay.xyz
 clinicatbf.com
 comwest.de
 coolimpool.org
-crossroadsmail.com
 daemsteam.com
 datazo.ca
 davidkoh.net
@@ -319,7 +318,6 @@ derkombi.de
 derluxuswagen.de
 dred.ru
 drevo.si
-easy-trash-mail.com
 email-jetable.fr
 emailresort.com
 esc.la
@@ -336,9 +334,6 @@ kakadua.net
 kopagas.com
 lain.ch
 luckymail.org
-mail-temporaire.com
-mailtemporaire.com
-mailtemporaire.fr
 ml8.ca
 naver.com
 negated.com
